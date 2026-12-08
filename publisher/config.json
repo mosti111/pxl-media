@@ -1,0 +1,9 @@
+{
+  "public_base": "https://mosti111.github.io/pxl-media",
+  "utc_offset_hours": 3,
+  "stale_hours": 20,
+  "linkedin_version": "202610",
+  "linkedin_org_id": "",
+  "banned_words": ["توك توك", "توكتوك", "tuk-tuk", "tuktuk", "tuk tuk", "زبون", "زباين", "$750", "750$", "750 دولار"],
+  "hold_terms": []
+}

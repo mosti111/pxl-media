@@ -1,0 +1,28 @@
+name: Refresh Instagram token
+
+# Instagram long-lived tokens last 60 days. This renews it every week and saves
+# it back into the IG_ACCESS_TOKEN secret, so it never expires.
+# Needs the secret GH_SECRETS_PAT: a fine-grained token for this repo only,
+# with "Secrets: read and write".
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python publisher/publish.py refresh-ig
+      - name: Save new token
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_PAT }}
+          NEW_TOKEN: ${{ steps.r.outputs.token }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::GH_SECRETS_PAT not set; token refreshed but not saved"; exit 1; fi
+          printf '%s' "$NEW_TOKEN" | gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY"

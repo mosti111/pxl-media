@@ -1,0 +1,56 @@
+name: Publish queued posts
+
+on:
+  schedule:
+    # Istanbul is UTC+3. Slots 17:00 and 22:30 (runs a little early; GitHub cron can lag).
+    - cron: "40 13 * * *"
+    - cron: "10 19 * * *"
+    # catch-up passes retry anything that failed or ran late
+    - cron: "40 14 * * *"
+    - cron: "10 20 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run = publish what is due, check = test the tokens only"
+        default: run
+        type: choice
+        options: [run, check]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    # Scheduled runs only publish once setup is done (repo variable PUBLISHER_ENABLED=true).
+    # Manual runs always work, so "check" can test the tokens before that.
+    if: github.event_name == 'workflow_dispatch' || vars.PUBLISHER_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish
+        id: pub
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          LI_ACCESS_TOKEN: ${{ secrets.LI_ACCESS_TOKEN }}
+          LI_ORG_ACCESS_TOKEN: ${{ secrets.LI_ORG_ACCESS_TOKEN }}
+          LI_ORG_ID: ${{ vars.LI_ORG_ID }}
+          LI_VERSION: ${{ vars.LI_VERSION }}
+        run: python publisher/publish.py "${{ inputs.mode || 'run' }}"
+      - name: Save results
+        if: always() && (inputs.mode || 'run') == 'run'
+        run: |
+          git config user.name "pxl-publisher"
+          git config user.email "pxl-publisher@users.noreply.github.com"
+          git add queue status
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish results $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
