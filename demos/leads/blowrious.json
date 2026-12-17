@@ -1,0 +1,63 @@
+{
+ "slug": "blowrious",
+ "trade": "salon",
+ "dialect": "gulf",
+ "name": "Blowrious",
+ "nameLatin": "",
+ "monogram": "B",
+ "kind": "صالون شعر",
+ "district": "النخيل",
+ "city": "الرياض",
+ "ownerLabel": "الصالون",
+ "tagline": "متخصصين في السشوار والويفز، وظهرنا في هاربرز بازار العربية.",
+ "instagram": "@blowrious",
+ "currency": "ر.س",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f7f0f3",
+  "ink": "#2a1630",
+  "accent": "#f0a6c8",
+  "accent2": "#f4d38b"
+ },
+ "sections": [
+  {
+   "title": "سشوار",
+   "items": [
+    {
+     "name": "سشوار ستريت",
+     "price": "120",
+     "tag": "الأشهر"
+    },
+    {
+     "name": "ويفز بالفرشاة",
+     "price": "170"
+    },
+    {
+     "name": "ويفز بالمكواة",
+     "price": "200"
+    }
+   ]
+  },
+  {
+   "title": "إضافات",
+   "items": [
+    {
+     "name": "ديتوكس للفروة",
+     "price": "50"
+    },
+    {
+     "name": "إضافة شامبو",
+     "price": "30"
+    }
+   ]
+  }
+ ],
+ "copy": {
+  "cta": "احجزي موعدك"
+ },
+ "priceNote": "الأسعار تبدأ من، حسب صفحتكم على Fresha.",
+ "highlight": {
+  "quote": "أفضل سشوار في الرياض",
+  "source": "تقييم على Fresha (مترجم) · ٤٫٩ من ٤٤١"
+ }
+}

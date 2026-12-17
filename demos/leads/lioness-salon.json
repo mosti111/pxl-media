@@ -1,0 +1,65 @@
+{
+ "slug": "lioness-salon",
+ "trade": "salon",
+ "dialect": "gulf",
+ "name": "Lioness Beauty",
+ "nameLatin": "صالون لايونس",
+ "monogram": "L",
+ "kind": "صالون نسائي",
+ "district": "شارع الوصل، جميرا ٣",
+ "city": "دبي",
+ "ownerLabel": "الصالون",
+ "tagline": "صالون راقي جديد في الوصل: حمام مغربي، شعر، وأظافر.",
+ "instagram": "",
+ "currency": "د.إ",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f6efe6",
+  "ink": "#3b2418",
+  "accent": "#c98b4f",
+  "accent2": "#d9a6a0"
+ },
+ "sections": [
+  {
+   "title": "سبا",
+   "items": [
+    {
+     "name": "حمام مغربي",
+     "tag": "الأكثر مدحًا"
+    }
+   ]
+  },
+  {
+   "title": "شعر",
+   "items": [
+    {
+     "name": "بي بي كريم (نص الجذور)",
+     "price": "317.5"
+    },
+    {
+     "name": "علاج بي بي كريم",
+     "desc": "يبدأ من ٦٣٥ د.إ"
+    }
+   ]
+  },
+  {
+   "title": "لمسات",
+   "items": [
+    {
+     "name": "خيط"
+    },
+    {
+     "name": "أظافر"
+    }
+   ]
+  }
+ ],
+ "copy": {
+  "cta": "احجزي موعدك"
+ },
+ "priceNote": "الأسعار من صفحتكم على Fresha وممكن تتغير.",
+ "highlight": {
+  "quote": "٤٫٨ من ٤٦ تقييم، والحمام المغربي أكثر شي ينمدح",
+  "source": "Fresha"
+ }
+}

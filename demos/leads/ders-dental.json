@@ -1,0 +1,55 @@
+{
+ "slug": "ders-dental",
+ "trade": "dental",
+ "dialect": "eg",
+ "name": "Ders Dental",
+ "nameLatin": "عيادة درس للأسنان",
+ "monogram": "D",
+ "kind": "عيادة أسنان",
+ "district": "ميديكال بارك ٢، التجمع الخامس",
+ "city": "القاهرة",
+ "ownerLabel": "العيادة",
+ "tagline": "د. محمد عاطف، أخصائي اللثة، وفريق بيهتم بابتسامتك من أول كشف.",
+ "instagram": "",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f0f5f4",
+  "ink": "#10302c",
+  "accent": "#8fd3c1",
+  "accent2": "#c9d8ff"
+ },
+ "sections": [
+  {
+   "title": "أساسي",
+   "items": [
+    {
+     "name": "كشف واستشارة"
+    },
+    {
+     "name": "تنظيف الأسنان"
+    },
+    {
+     "name": "حشو عصب"
+    }
+   ]
+  },
+  {
+   "title": "تجميل وزراعة",
+   "items": [
+    {
+     "name": "تبييض"
+    },
+    {
+     "name": "فينير بورسلين"
+    },
+    {
+     "name": "زراعة أسنان"
+    }
+   ]
+  }
+ ],
+ "highlight": {
+  "quote": "٤٫٩ من ٥ في ٢١ تقييم موثّق",
+  "source": "WhatClinic · آخر تقييم أكتوبر ٢٠٢٦"
+ }
+}

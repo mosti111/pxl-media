@@ -1,0 +1,51 @@
+{
+ "slug": "bosnian-kitchen",
+ "trade": "food",
+ "dialect": "eg",
+ "name": "The Bosnian Kitchen",
+ "nameLatin": "المطبخ البوسني",
+ "monogram": "B",
+ "kind": "أكل بوسني",
+ "district": "القاهرة الجديدة",
+ "city": "القاهرة",
+ "tagline": "طعم البلقان في التجمع: بليسكافيتسا وتشيفابي على الأصول.",
+ "instagram": "@bosnian.kitchen",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f3f1ea",
+  "ink": "#13234a",
+  "accent": "#f2c230",
+  "accent2": "#4c6fb5"
+ },
+ "sections": [
+  {
+   "title": "المشويات",
+   "items": [
+    {
+     "name": "بليسكافيتسا",
+     "desc": "البرجر البوسني",
+     "tag": "الأشهر"
+    },
+    {
+     "name": "تشيفابي ميكس"
+    },
+    {
+     "name": "تشيفابي لافرز"
+    }
+   ]
+  },
+  {
+   "title": "جنب",
+   "items": [
+    {
+     "name": "بطاطس"
+    }
+   ]
+  }
+ ],
+ "priceNote": "الأسعار تتحط هنا من المنيو بتاعكم.",
+ "highlight": {
+  "quote": "البليسكافيتسا هي النجمة.",
+  "source": "Enterprise (مترجم) · ٤٫٢ على طلبات من حوالي ١٠٠٠ تقييم"
+ }
+}

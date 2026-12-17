@@ -1,0 +1,60 @@
+{
+ "slug": "haas",
+ "trade": "food",
+ "dialect": "gulf",
+ "name": "Haas",
+ "nameLatin": "",
+ "monogram": "H",
+ "kind": "قهوة مختصة",
+ "district": "جميرا ١، مقابل مركاتو",
+ "city": "دبي",
+ "font": "Reem Kufi",
+ "fontQuery": "Reem+Kufi:wght@600",
+ "tagline": "قهوة مختصة بحبوب من إثيوبيا والبرازيل وكولومبيا، وكيك يوصل من أبوظبي كل يوم.",
+ "instagram": "@haas.ae",
+ "currency": "د.إ",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#efeae2",
+  "ink": "#1d1d1b",
+  "accent": "#c9a66b",
+  "accent2": "#9fb8a0"
+ },
+ "sections": [
+  {
+   "title": "بارد",
+   "items": [
+    {
+     "name": "آيس سبانش لاتيه",
+     "price": "30",
+     "tag": "الأكثر طلبًا"
+    },
+    {
+     "name": "آيس ماتشا لاتيه",
+     "price": "35"
+    }
+   ]
+  },
+  {
+   "title": "القهوة",
+   "items": [
+    {
+     "name": "قهوة اليوم",
+     "desc": "إثيوبيا · البرازيل · كولومبيا"
+    }
+   ]
+  },
+  {
+   "title": "حلا",
+   "items": [
+    {
+     "name": "كيك اليوم",
+     "desc": "يوصل طازج من أبوظبي كل يوم"
+    }
+   ]
+  }
+ ],
+ "copy": {
+  "cta": "شف المنيو واطلب"
+ }
+}

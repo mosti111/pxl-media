@@ -1,0 +1,4 @@
+{"slug":"sample-dental","trade":"dental","dialect":"gulf","name":"عيادة لمعة","nameLatin":"Lamaa Dental","monogram":"ل","kind":"عيادة أسنان","district":"حي الملقا","city":"الرياض","tagline":"ابتسامتك بإيد هادية: كشف واضح، وخطة علاج قبل أي خطوة.","instagram":"@lamaa.example","hours":"٤م – ١١م","colors":{"bg":"#eef4f6","ink":"#0f2a33","accent":"#7fd6c8","accent2":"#9bb7ff"},
+"sections":[{"title":"أساسي","items":[{"name":"كشف واستشارة","desc":"فحص كامل وأشعة"},{"name":"تنظيف وتلميع"}]},{"title":"تجميل","items":[{"name":"تبييض الأسنان","tag":"عرض الشهر"},{"name":"فينير"},{"name":"تقويم شفاف"}]}],
+"copy":{"cta":"احجز موعدك","sub":"اختر الخدمة واليوم والساعة، والحجز يوصل العيادة على واتساب."},
+"highlight":{"quote":"الدكتور شرح لي كل شي قبل ما يبدأ، وما حسيت بأي ألم.","source":"مثال لتقييم"}}

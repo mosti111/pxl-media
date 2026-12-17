@@ -1,0 +1,4 @@
+{"slug":"sample-salon","trade":"salon","dialect":"gulf","name":"صالون نَدى","nameLatin":"Nada Beauty Lounge","monogram":"ن","kind":"صالون نسائي","district":"جميرا","city":"دبي","tagline":"شعر، أظافر، وراحة بال. موعدك محجوز لك ولا انتظار.","instagram":"@nada.example","hours":"١٠ص – ١٠م","colors":{"bg":"#f7eeee","ink":"#3a1d2b","accent":"#e7a3b4","accent2":"#d9b56b"},
+"sections":[{"title":"شعر","items":[{"name":"سشوار"},{"name":"صبغة كاملة","tag":"الأكثر حجزًا"},{"name":"بروتين"}]},{"title":"أظافر","items":[{"name":"مانيكير جل"},{"name":"بديكير"}]}],
+"copy":{"cta":"احجزي موعدك"},
+"highlight":{"quote":"أحسن صبغة سويتها بحياتي، والبنات ذوق.","source":"مثال لتقييم"}}

@@ -1,0 +1,69 @@
+{
+ "slug": "kasa",
+ "trade": "salon",
+ "dialect": "gulf",
+ "name": "KASA",
+ "nameLatin": "Kasa Beauty Salon",
+ "monogram": "K",
+ "kind": "صالون نسائي",
+ "district": "وصل ٥١ مول، جميرا ١",
+ "city": "دبي",
+ "ownerLabel": "الصالون",
+ "font": "El Messiri",
+ "fontQuery": "El+Messiri:wght@600",
+ "tagline": "صالون نسائي راقي في وصل ٥١: شعر وأظافر بإيد تعرف شغلها.",
+ "instagram": "",
+ "currency": "د.إ",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f4efec",
+  "ink": "#2b2324",
+  "accent": "#d8b4a0",
+  "accent2": "#b9c3b0"
+ },
+ "sections": [
+  {
+   "title": "شعر",
+   "items": [
+    {
+     "name": "سشوار",
+     "price": "150"
+    },
+    {
+     "name": "قص شعر",
+     "price": "250"
+    },
+    {
+     "name": "صبغة جذور",
+     "price": "250"
+    },
+    {
+     "name": "صبغة جذور بدون أمونيا",
+     "price": "300",
+     "tag": "لطيفة على الشعر"
+    }
+   ]
+  },
+  {
+   "title": "إضافات",
+   "items": [
+    {
+     "name": "قص أطفال",
+     "price": "100"
+    },
+    {
+     "name": "غسيل شعر",
+     "price": "50"
+    }
+   ]
+  }
+ ],
+ "copy": {
+  "cta": "احجزي موعدك"
+ },
+ "priceNote": "الأسعار تبدأ من، حسب صفحتكم على Fresha.",
+ "highlight": {
+  "quote": "٤٫٨ من ٤٥٦ تقييم",
+  "source": "Fresha"
+ }
+}

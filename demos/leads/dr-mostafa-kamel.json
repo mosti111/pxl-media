@@ -1,0 +1,50 @@
+{
+ "slug": "dr-mostafa-kamel",
+ "trade": "dental",
+ "dialect": "eg",
+ "name": "د. مصطفى كامل",
+ "nameLatin": "Let's Design Your Perfect Smile",
+ "monogram": "م",
+ "kind": "تجميل أسنان",
+ "district": "السليمانية",
+ "city": "الرياض",
+ "ownerLabel": "العيادة",
+ "tagline": "ابتسامة هوليوود بتتصمم لك، من أول استشارة لآخر لمسة.",
+ "instagram": "",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f3f6f9",
+  "ink": "#0e1f33",
+  "accent": "#e8d5a3",
+  "accent2": "#a9c7ea"
+ },
+ "sections": [
+  {
+   "title": "تصميم الابتسامة",
+   "items": [
+    {
+     "name": "هوليوود سمايل",
+     "tag": "التخصص"
+    },
+    {
+     "name": "فينير"
+    },
+    {
+     "name": "تيجان"
+    }
+   ]
+  },
+  {
+   "title": "البداية",
+   "items": [
+    {
+     "name": "كشف واستشارة"
+    }
+   ]
+  }
+ ],
+ "highlight": {
+  "quote": "٤٫٩ من ٥ في ٦٤ تقييم على جوجل",
+  "source": "ومريض عامل ابتسامته من ٢٠٢٢ لسه راضي عنها، حسب تقييم على جوجل"
+ }
+}

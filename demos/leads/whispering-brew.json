@@ -1,0 +1,65 @@
+{
+ "slug": "whispering-brew",
+ "trade": "food",
+ "dialect": "eg",
+ "name": "Whispering Brew",
+ "nameLatin": "",
+ "monogram": "W",
+ "kind": "كافيه وبرانش",
+ "district": "فوج مول، القاهرة الجديدة",
+ "city": "القاهرة",
+ "font": "El Messiri",
+ "fontQuery": "El+Messiri:wght@600",
+ "tagline": "برانش على رواقة وقهوة مظبوطة في قلب فوج مول.",
+ "instagram": "@whisperingbrew",
+ "currency": "ج.م",
+ "hours": "مواعيدكم هنا",
+ "colors": {
+  "bg": "#f5ede6",
+  "ink": "#4a1420",
+  "accent": "#b23a48",
+  "accent2": "#e8c9a8"
+ },
+ "sections": [
+  {
+   "title": "أومليت",
+   "items": [
+    {
+     "name": "أومليت سبانخ بالكريمة",
+     "price": "300",
+     "tag": "اختيار المراجعين"
+    },
+    {
+     "name": "ستيك أومليت",
+     "price": "420"
+    },
+    {
+     "name": "أومليت كلاسيك",
+     "price": "280"
+    }
+   ]
+  },
+  {
+   "title": "برانش",
+   "items": [
+    {
+     "name": "سالمون ديل بنديكت",
+     "price": "420"
+    },
+    {
+     "name": "كريسبي بيكون",
+     "price": "360"
+    },
+    {
+     "name": "سموكد تركي وتفاح",
+     "price": "300"
+    }
+   ]
+  }
+ ],
+ "priceNote": "الأسعار من المنيو المنشور قبل ١٤٪ ضريبة، وممكن تكون اتغيرت.",
+ "highlight": {
+  "quote": "القهوة غنية ومليانة طعم.",
+  "source": "Enterprise، أكتوبر ٢٠٢٦ (مترجم)"
+ }
+}
