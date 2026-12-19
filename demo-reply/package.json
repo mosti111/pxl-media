@@ -1,0 +1,9 @@
+{
+  "name": "pxl-demo-reply",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Replies to «ديمو» comments on PXL's Instagram and Facebook Page with one private message (Meta Private Replies API).",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
