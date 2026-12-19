@@ -273,7 +273,7 @@ $("#areas").addEventListener("click", e => {
 const days = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() + i); return d; });
 const dayName = (d, i) => i === 0 ? "النهارده" : i === 1 ? "بكرة" : new Intl.DateTimeFormat("ar-EG", {weekday:"long"}).format(d);
 const dateTxt = d => new Intl.DateTimeFormat("ar-EG", {day:"numeric", month:"short"}).format(d);
-const SLOTS = ["٢ ظ", "٤ ع", "٧ م", "٨ م", "٩ م", "١٠ م"];
+const SLOTS = ["٢ ظ", "٤ ع", "٧ م", "٨ م", "٩ م", "١١ م"];
 const OCC = ["عادي", "عيد ميلاد", "عزومة شغل", "خطوبة"];
 const bk = {day:1, slot:"٨ م", ppl:4, occ:"عادي"};
 const chips = (el, arr, key, label, sub) => { $(el).innerHTML = arr.map((v, i) => `<button type="button" class="chip" data-k="${key}" data-v="${typeof v === "object" ? i : v}">${label ? label(v, i) : v}${sub ? `<small>${sub(v)}</small>` : ""}</button>`).join(""); };
